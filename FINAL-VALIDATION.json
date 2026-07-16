@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "checks": {
+    "gallery_has_9_photos": true,
+    "gallery_js_has_9_items": true,
+    "tenth_asset_removed": true,
+    "no_nth_child_10_rules": true,
+    "desktop_three_columns": true,
+    "mobile_three_columns": true,
+    "no_missing_local_assets": true,
+    "no_broken_internal_anchors": true,
+    "javascript_syntax_valid": true,
+    "lightbox_present": true
+  },
+  "removed_gallery_item": {
+    "src": "assets/gallery/gallery-alazhar-02.webp",
+    "title": "Al-Azhar II",
+    "label": "Student chapter",
+    "alt": "Malfin berada di depan gedung Fakultas Ushuluddin Universitas Al-Azhar"
+  },
+  "missing_local_assets": [],
+  "broken_internal_anchors": [],
+  "javascript_checks": [
+    {
+      "script": 0,
+      "passed": true,
+      "error": ""
+    },
+    {
+      "script": 1,
+      "passed": true,
+      "error": ""
+    }
+  ],
+  "gallery_count": 9
+}
